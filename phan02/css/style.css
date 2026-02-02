@@ -1,0 +1,193 @@
+:root{
+    --primary-color:#33ACE2;
+    --secondary-color:#ed3237;
+}
+.nav-link{
+    color: var(--primary-color);
+}
+.nav-link:hover{
+    color:var(--secondary-color);
+}
+footer p{
+    color:var(--primary-color);
+}
+footer p:hover{
+    color:var(--secondary-color);
+}
+/* card */
+.card{
+    background-color: antiquewhite;
+    padding: 20px;
+    overflow: hidden;
+}
+.card img:hover{
+    transform: scale(1.1);
+}
+/*end card */
+/* intro */
+.container1{
+width: 100%;
+height: 100vh;
+position:relative;
+}
+.background-map{
+    background-image:url("../img/map_songsaigon.jpg");
+    width: 100%;
+    height:100%;
+    background-repeat: no-repeat;
+    background-size:cover ;
+    background-position: center ;
+    position: absolute;
+    filter: blur(5px);
+    z-index: 0;
+}
+.background-overlay{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: rgba(1,55,71,0.85);
+    z-index: 1;
+}
+.khung{
+    position: absolute;
+    width: 800px;
+    height:600px;
+    background-color: white;
+    z-index: 2;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);     
+}
+.map{
+    height: 80%;
+    width: 100%;
+    background-image:url("../img/map_songsaigon.jpg");
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    transition: background-position 0.9s ease;
+}
+.fa-solid.fa-location-dot{
+    font-size:20px;
+    color:red;
+    position: absolute;
+    top:34%;
+    left:34%;
+    animation: 0.5s hieuUng infinite;
+    transition: top 0.9s ease,left 0.9s ease;
+}
+.containerLogo{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+}
+.logo{
+    width:150px;
+    height:auto;
+}
+.logo.round{
+    width: 60px;
+}
+@keyframes hieuUng{
+    0%, 100%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-10px);
+    }
+}
+@font-face {
+    font-family: tenFont;
+    src: url("../fonts/SVN-Batman\ Forever\ Alternate.otf")format("opentype");
+}
+.logo:hover{
+    animation: 0.4s hieuUng infinite;
+}
+@keyframes hieuUng2{
+    0%,100%{
+        color: #999999;
+    }
+    50%{
+        color: #ffffff;
+    }
+}
+.text-left{
+    position: absolute;
+    transform:rotate(-90deg);
+    z-index: 4;
+    top:50%;
+    left:0;
+    font-family: tenFont,sans-serif;
+    font-size: 50px;
+    -webkit-text-stroke:1px #ffffff;
+    animation: hieuUng2 0.5s infinite;
+}
+.text-right{
+    position: absolute;
+    transform:rotate(-90deg) translateY(-50%);
+    z-index: 4;
+    top:40%;
+    right:-10%;
+    font-family: tenFont,sans-serif;
+    font-size: 50px;
+    -webkit-text-stroke:1px #ffffff;
+    animation: hieuUng2 0.5s infinite;
+}
+.fa-chevron-up{
+    position: absolute;
+    top:20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 30px;
+}
+.fa-chevron-down{
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 30px;
+}
+.vienDuoi{
+    width: 100%;
+    height: 50px;
+    position: absolute;
+    top:60%;
+}
+.vienTren{
+    width: 100%;
+    height: 50px;
+    position: absolute;
+    top:10%;
+}
+/*end intro */
+/* card */
+ .container h2{
+    text-align:center;
+    margin-top: 50px;
+}
+
+/*end card */
+.like{
+    width: 50px;
+    height: 30px;
+    border:1px solid red;
+    text-align: center;
+    background-color: #ffffff;
+}
+/* phan trang */
+.phanTrang{
+    display:flex;
+    text-align: center;
+    margin-top: 20px;
+}
+.trang{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    border:1px solid pink;
+    width:50px;
+    height:50px;
+    color:rgb(232, 26, 60);
+}
+/*end phan trang */

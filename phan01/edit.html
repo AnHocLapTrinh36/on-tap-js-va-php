@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Chu</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+      <header>
+      <nav style="background-color: pink">
+        <div class="container">
+          <div class="navbar navbar-expand-lg">
+            <a href="index.html">
+              <img
+                src="img/ten du an.png"
+                alt="logo"
+                class="img-fluid"
+                style="width: 70px"
+              />
+            </a>
+            <button
+              class="navbar-toggler"
+              data-bs-target="#menu"
+              data-bs-toggle="collapse"
+            >
+              <i class="navbar-toggler-icon"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+              <ul class="navbar-nav mx-auto">
+                <li class="nav-item mx-5">
+                  <a href="index.html" class="nav-link">Trang chủ</a>
+                </li>
+                <li class="nav-item mx-5">
+                  <a href="gioithieu.html"  class="nav-link">Giới thiệu</a>
+                </li>
+                <li class="nav-item mx-5">
+                  <a href="baiviet.html"  class="nav-link">Bài viết</a>
+                </li>
+                <li class="nav-item mx-5" class="nav-link">
+                  <a href="#"class="nav-link">Liên hệ</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- section one -->
+      <section>
+        <div class="container">
+          <h2>Chi tiết bài viết </h2>
+          <div class="card section-one"></div>
+        </div>
+      <section>
+      <!--end section one -->
+      <!-- section four -->
+      <section>
+        <div class="container">
+          <h2>Các bài viết cùng chủ đề </h2>
+          <div class="row section-four"></div>
+        </div>
+      </section>
+      <!--end section four -->
+    </main>
+    <script>
+      const data = [
+        {
+          section: "ssg",
+          id: 0,
+          content: `
+         <img src='' alt=''>
+              <div class="card-body">
+                <h5 class="card-title">
+                    <p class="card-text">
+
+                    </p>
+                </h5>
+              </div>`,
+        },
+        {
+          section: "btdtls",
+          id: 0,
+          text:`"Năm 1868, chính quyền Pháp bắt đầu cho thiết kế và xây dựng tại trung tâm thành phố Sài Gòn một Dinh thự làm nơi ở cho Thống đốc Nam kỳ, khi xây xong có tên gọi là Dinh Norodom.
+                Công trình do viên thống đốc Pháp tại miền Nam Việt Nam là La Grandière đặt viên đá đầu tiên khởi công xây dựng ngày 23/02/1868 và hoàn tất vào năm 1871. Từ 1887 - 1945, nhiều đời toàn quyền Pháp đã sử dụng dinh thự này làm nơi ở và làm việc trong suốt thời kỳ xâm lược Ðông Dương.
+                Ngày 09/3/1945, phát xít Nhật đảo chính Pháp, độc chiếm Ðông Dương, Dinh Norodom là nơi làm việc của chính quyền Nhật ở Việt Nam.
+                Tháng 9/1945, Nhật thất bại trong chiến tranh thế giới thứ II, Pháp trở lại chiếm Nam Bộ, Dinh Norodom là trụ sở làm việc của bộ máy chiến tranh xâm lược của Pháp ở Việt Nam.
+                Ngày 07/9/1954, Dinh Norodom được bàn giao giữa đại diện chính phủ Pháp, Ðại tướng Paul Ely với đại diện chính quyền Sài Gòn là Thủ tướng Ngô Ðình Diệm. Ngô Ðình Diệm đã quyết định đổi tên Dinh thành Dinh Ðộc Lập. 
+                Ngày 27/02/1962, phe đảo chính đã cử hai viên phi công quân đội Sài Gòn lái 2 máy bay AD6 ném bom làm sập toàn bộ phần chính cánh trái của Dinh. Do không thể khôi phục lại, Ngô Ðình Diệm đã cho san bằng và xây một dinh thự mới ngay trên nền đất cũ theo đồ án thiết kế của Kiến trúc sư Ngô Viết Thụ. Ngô Ðình Diệm quyết định khởi công xây dựng Dinh ngày 01/7/1962. 
+                Trong Chiến dịch Hồ Chí Minh lịch sử, vào lúc 10h45 ngày 30/4/1975, xe tăng mang số hiệu 843 của Quân Giải phóng thuộc Ðại đội 4, Tiểu đoàn 1, Lữ đoàn xe tăng 203, Quân đoàn 2 dẫn đầu đội hình đã húc nghiêng cổng phụ của Dinh Ðộc Lập, tiếp đó xe tăng mang số hiệu 390 đã húc tung cổng chính tiến thẳng vào Dinh. 11h30’ cùng ngày, Trung úy Bùi Quang Thận - Ðại đội trưởng chỉ huy xe tăng 843 đã hạ lá cờ 3 sọc xuống, kéo lá cờ Mặt trận Dân tộc giải phóng miền Nam Việt Nam lên. Cờ phấp phới tung bay trên nóc Dinh, kết thúc 30 năm chiến tranh gian khổ và anh dũng của dân tộc Việt Nam. Tinh thần và ý chí của nhân dân Việt Nam là độc lập dân tộc và thống nhất đất nước đã toàn thắng.
+                Ngày nay, Dinh Ðộc Lập là di tích quốc gia đặc biệt được đông đảo du khách trong nước và nước ngoài đến tham quan và là nơi hội họp, tiếp khách của các cấp lãnh đạo trung ương cũng như của thành phố."
+                `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/2.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                      Dinh Độc Lập 
+                    </h5>
+                    <p class="card-text">
+                        Năm 1868, chính quyền Pháp bắt đầu cho thiết kế và xây dựng tại trung tâm thành phố Sài Gòn một Dinh
+                      </p>
+                       <a href="edit.html?section=btdtls&id=0" class="btn btn-primary">Xem thêm </a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "btdtls",
+          id: 1,
+          text:`"Điện Ngọc Hoàng (Chùa Phước Hải) tọa lạc tại số 73 đường Mai Thị Lựu, phường Đa Kao, Quận 1, là một trong những ngôi chùa cổ nổi tiếng của Sài Gòn xưa. Nơi đây được Bộ Văn hóa xếp hạng là di tích kiến trúc nghệ thuật quốc gia theo Quyết định số 2754QĐ/BT ngày 15 tháng 10 năm 1994.
+                Là một trong những ngôi chùa cổ nổi tiếng của Sài Gòn xưa, chùa Phước Hải có nhiều tên gọi khác nhau: người Pháp gọi là chùa Đa Kao hoặc Empereur de Jade, người Việt gọi là chùa Ngọc Hoàng, người Hoa gọi là Ngọc Hoàng Điện. Năm 1982, chùa đổi tên là chùa Phước Hải. Theo nhận xét của một học giả Pháp thì đây là “một ngôi chùa đẹp nhất ở Nam phần và thú vị nhất do các tư liệu lý thú đã mang lại về tôn giáo của người Hoa ở Đông Dương”.
+                Chùa Phước Hải do sư tổ Lưu Minh, người Hoa từ Trung Quốc sang xây dựng vào năm Nhâm Thìn (1892), đến năm Canh Tý (1900) chùa được xây dựng xong và khánh thành vào năm 1906. 
+                Chùa Phước Hải gồm “Ngọc Hoàng cung Thủy nguyệt cung” bên phải và “Ngọc Hư cung” bên trái. Vị thần tối cao được thờ phụng là Ngọc Hoàng Thượng Đế. Ngoài ra, trong chùa còn thờ Phật, Bồ Tát và các vị Thần. Phía dưới điện thờ Ngọc Hoàng đặt 7 bài vị. Bài vị lớn nhất đặt ở giữa ghi hàng chữ “Ngọc Hoàng đại thiên chuyên cung cao Thượng Đế”. Các bài vị khác ghi tên một số các vị thần như Nam Tào, Bắc Đẩu, Hoa Đà Tiên Sư, Tề Thiên Đại Thánh, Quan Thánh Đế Quân, Thần Nhật, Nguyệt. Gian phía trái, từ cổng chính bước vào, thờ Bà Mẹ Sanh, mẹ Đậu (Kim Huê Nương Nương) và 12 Mụ bà. Đặc biệt, chùa còn thờ “Viên đá bản xứ” tượng trưng “Ông Tà” (Neak Tà) của người Khmer ở trong ngôi miếu cổ bên hông chùa.
+                Trong thời kỳ kháng chiến chống đế quốc Mỹ, chùa còn là một cơ sở cách mạng do Hòa thượng Thích Vĩnh Khương tổ chức nuôi giấu cán bộ chiến sĩ từ chiến khu vào thành phố.
+                Điện Ngọc Hoàng có sự ảnh hưởng nhất định trong đời sống tinh thần của cả người Việt và người Hoa. Du khách đến viếng chùa không chỉ là những người ở quanh vùng, mà cả người miền Đông Nam Bộ và miền Tây Nam Bộ cũng đến chùa chiêm bái và tế lễ."
+        `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/2.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                       Điện Ngọc Hoàng
+                    </h5>
+                    <p class="card-text">
+                        Điện Ngọc Hoàng (Chùa Phước Hải) tọa lạc tại số 73 đường Mai Thị Lựu, phường Đa Kao, Quận 1, là một 
+                   <a href="edit.html?section=btdtls&id=1" class="btn btn-primary">Xem thêm </a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "btdtls",
+          id: 2,
+          text:`"Miếu Thiên Hậu được khởi dựng năm 1887, là một trong những nơi thờ tự lâu đời nhất của người Hoa tại thành phố Hồ Chí Minh. Miếu Thiên Hậu được Bộ Văn hóa - Thông tin xếp hạng là di tích kiến trúc nghệ thuật quốc gia theo Quyết định số 722/QĐ-BVHTT ngày 25 tháng  4 năm 1998.
+                Năm 1920 miếu bị cháy. Năm 1922, miếu được Ban Trị sự Quảng Đông - Sài Gòn xây dựng lại. Trước đây, miếu Thiên Hậu có Quảng Triệu hội quán, đối diện miếu là chợ Cầu Ông Lãnh nên còn gọi là “Chùa Bà cầu Ông Lãnh”.
+                Mặt bằng tổng thể của miếu được chia thành 3 trục: trục chính ở giữa và hai trục phụ hai bên. Ba trục kết hợp với nhau tạo thành hình chữ “khẩu” hoặc chữ “quốc” (chữ Hán). Các thành phần kiến trúc trên trục chính gồm: hàng hiên, sân thiên tỉnh, nhà niệm, tiền điện, trung điện, chính điện. Hai trục phụ bố trí đối xứng qua trục chính; nửa trước hai trục phụ làm trường học, nửa sau để thờ cúng; phần giữa được đúc thêm một tầng lầu vào năm 1972 dùng làm văn phòng của Ban quản lý miếu.
+                Trên mái trục chính được trang trí nhiều tượng gốm. Mặt dựng đầu hồi của trục chính và trục phụ đều có go bờ chỉ uốn lượn hình sóng biển. Kiểu mái ngói xanh theo lối âm dương tiểu đại hay ống ngõa, cuối mái có đường diềm tráng men xanh, trang trí tượng gốm trên đỉnh và mặt dựng đầu hồ. Bộ khung chịu lực của miếu bằng gỗ, được dựng theo kiểu chồng rường- đấu củng. Các thanh chống đứng trong bộ vì kèo được chạm khắc hoa văn. Toàn bộ công trình có 14 hàng cột, chân cột bằng đá chạm khắc kiểu chân vuông, bát giác, hoa sen.
+                Trong di tích miếu Thiên Hậu có nhiều hiện vật có giá trị, nổi bật nhất là 3 bộ lư (một bằng thiếc pha chì, đặt ở trung điện, trên bàn thờ Ngọc Hoàng; một bằng chì, đặt ở chính điện, trên bàn thờ Long Mẫu Nương Nương; một bằng đá trắng vân màu nâu, đặt ở chính điện, trên bàn thờ bà Thiên Hậu) và các bức tượng bằng giấy bồi (tượng bà Thiên Hậu, tượng bà Kim Hoa, tượng Long Mẫu và các tượng cô hầu)."
+                `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Mieu Thien Hau 5.jpg" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                      Miếu Thiên Hậu
+                    </h5>
+                    <p class="card-text">
+                      Miếu Thiên Hậu được khởi dựng năm 1887, là một trong những nơi thờ tự lâu đời nhất của người Hoa tại
+                     </p>
+                      <a href="edit.html?section=btdtls&id=2" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "btdtls",
+          id: 3,
+          text:`"Bảo tàng Lịch sử TP. Hồ Chí Minh, trước đây là Bảo tàng Blanchard de la Brosse thành lập năm 1929 và là bảo tàng đầu tiên ở miền Nam.
+                Từ năm 1956, Bảo tàng mang tên “Viện Bảo tàng Quốc gia Việt Nam” tại Sài Gòn, nơi trưng bày về mỹ thuật cổ một số nước Châu Á.
+                Ngày 23/8/1979, bảo tàng chính thức đổi tên là Bảo tàng Lịch sử Thành phố Hồ Chí Minh theo Quyết định số 235/QĐ-UB của Ủy ban Nhân dân Thành phố.
+                Năm 2012, tòa nhà Bảo tàng được công nhận là Di tích kiến trúc nghệ thuật cấp Quốc gia.
+                Hiện nay, Bảo tàng sở hữu hơn 40.000 hiện vật với nhiều sưu tập độc đáo, quý giá có nguồn gốc từ nhiều quốc gia, dân tộc; chất liệu, loại hình vô cùng đa dạng. Các bộ sưu tập giới thiệu về lịch sử, văn hóa Việt Nam từ thời nguyên thủy đến năm 1945 và giới thiệu về những nét văn hóa độc đáo ở các tỉnh phía Nam và một số nước châu Á.
+                Trên khuôn viên rộng 6.057m2, quần thể kiến trúc Bảo tàng gồm 2 tòa nhà: Tòa nhà trước xây năm 1927 và tòa nhà sau xây năm 1970.
+                Tòa nhà trước mang nét kiến trúc cổ kính, mang phong cách Đông Dương, có chiều dài 70m, rộng 30m, tổng diện tích sử dụng là 2.100m2. Mặt bằng tổng thể gồm khối tháp bát giác ở giữa làm điểm nhấn và cũng là trục đối xứng cho hai dãy nhà hai bên. Các hoa văn trang trí kiến trúc bảo tàng tuy được làm bằng nhiều chất liệu khác nhau (gỗ, sắt, xi măng) nhưng đều phổ biến và tương đồng với nhiều công trình kiến trúc cổ đương thời. Mỗi chi tiết có ý nghĩa khác nhau nhưng tất cả đều mang ý tốt lành, đã cho thấy sự giao lưu văn hóa Việt - Pháp, góp phần làm cho công trình kiến trúc bảo tàng mang nét Á Đông nhưng cũng rất Tây phương.
+                Tòa nhà sau được xây hình chữ U, nối tiếp vào tòa nhà trước, có diện tích 1.000m2, được thiết kế hài hòa và xử lý cảnh quan phù hợp với kiến trúc cổ của tòa nhà trước. 
+                Nhìn chung, kiến trúc của công trình có những thiết kế phù hợp với công năng của một bảo tàng như: Nền cao, tường xây dày để chống ẩm và chịu lực tốt; trần cao có cửa sổ sát mái để tận dụng ánh sáng tự nhiên chiếu sáng cho các gian phòng...
+                "
+                `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/4.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Bảo tàng lịch sử Hồ Chí Minh
+                    </h5>
+                    <p class="card-text">
+                       Bảo tàng Lịch sử TP. Hồ Chí Minh, trước đây là Bảo tàng Blanchard de la Brosse thành lập năm 1929 và
+                    </p>
+                    <a href="edit.html?section=btdtls&id=3" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "ddvs",
+          id: 0,
+          text:`"Sau Đồng khởi, đến năm 1967 phong trào đào địa đạo ở Củ Chi từng bước được cải tiến và phát triển mạnh mẽ trên phạm vi toàn huyện, đặc biệt là ở 6 xã phía Bắc. Riêng xã Nhuận Đức có hệ thống địa đạo liên hoàn 4 ấp: Ấp Bàu Trăn, ấp Xóm Bưng, ấp Bà Thiên, ấp Bến Đình.
+                Do Bến Đình có địa thế rất thuận lợi, có khu rừng trích trải dài trên 100 ha, dáng đất cao ráo, rắn chắc, khó bị sụp lỡ lại nằm cặp sông Sài Gòn, trường hợp địch hành quân càn quét, ta có thể cơ động về phía sông rút lui an toàn. Vì vậy, Huyện ủy Củ Chi chọn Bến Đình làm căn cứ cơ bản để lãnh đạo, chỉ đạo quân và dân Củ Chi trong cuộc chiến khốc liệt với quân Mỹ từ 1968 đến 1975.
+
+                Địa đạo Bến Đình: tổng diện tích 67.086,2m2, gồm các địa đạo, cụm công trình: hội trường chiếu phim; hầm bí mật (nắp hầm); hầm chông; ụ chiến đấu cá nhân; chiến hào; lối lên xuống địa đạo (miệng tròn); khu tái hiện quan cảnh nghỉ ngơi của du kích; lỗ thông hơi (ụ mối); xe tăng M41; nhà trưng bày vũ khí tự tạo của du kích; xưởng công binh; nhà tái hiện làng nghề truyền thống (làm bánh tráng, nấu rượu, xây lúa gạo…); khu tái hiện quang cảnh đào địa đạo; miệng giếng thí; hầm may quân trang; nhà làm dép râu; hố bom B52; hầm bảo vệ; hầm ở và làm việc của Bí thư Huyện ủy; hầm hội trường; bếp Hoàng Cầm; hầm ăn; ụ chứa khói và lỗ thoát khói; lối lên xuống địa đạo; lỗ thông hơi; hầm y tế; hố bom B52"
+                `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/16-14047024021321.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Địa đạo bến đình 
+                    </h5>
+                    <p class="card-text">
+                 Sau Đồng khởi, đến năm 1967 phong trào đào địa đạo ở Củ Chi từng bước được cải tiến và phát triển mạ
+                   </p>
+                    <a href="edit.html?section=ddvs&id=0" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        }
+        ,
+        {
+          section: "ddvs",
+          id: 1,
+          text:`"Địa đạo Củ Chi là hệ thống đường hầm phòng thủ trong lòng đất do dân quân huyện Củ Chi, Tp. Hồ Chí Minh đào trong vòng 22 năm từ năm 1946 - 1968 bằng các dụng cụ thô sơ nhưng có thiết kế thành hệ thống khoa học, góp phần vào thắng lợi của công cuộc kháng chiến chống Mỹ.
+                Nằm cách trung tâm Thành phố Hồ Chí Minh khoảng 70 km về hướng Tây Bắc, Địa đạo Củ Chi là nơi thu nhỏ trận đồ biến hóa và sáng tạo của quân và dân Củ Chi trong cuộc kháng chiến lâu dài, ác liệt suốt 30 năm chống kẻ thù xâm lược, giành độc lập, tự do cho Tổ quốc.
+                Cấu trúc địa đạo
+                Hệ thống địa đạo chạy ngoắt ngoéo trong lòng đất, từ đường “xương sống” (đường chính) tỏa ra vô số nhánh dài ngắn, ăn thông với nhau, hoặc độc lập chấm dứt tùy theo địa hình. Có nhiều nhánh trổ ra sông Sài Gòn, để khi bị tình thế nguy kịch, có thể vượt qua sông sang vùng căn cứ Bến Cát (Bình Dương).
+                Đây là một kỳ quan đánh giặc độc đáo có một không hai với khoảng 250 km đường hầm tỏa rộng như mạng nhện trong lòng đất, có các công trình liên hoàn với địa đạo như: Chiến hào, ụ, ổ chiến đấu, hầm ăn, ngủ, hội họp, sinh hoạt, quân y, kho cất dấu lương thực, giếng nước, bếp Hoàng Cầm …
+                Địa đạo ra đời mang một ý nghĩa quan trọng đặc biệt trong hoạt động chiến đấu, công tác đối với cán bộ, chiến sĩ và đồng bào vùng ven Sài Gòn - Chợ Lớn - Gia Định. Địa đạo Củ Chi đã góp phần xứng đáng vào công cuộc kháng chiến, thực hiện nhiều trận đánh lớn như Tết Mậu Thân 1968, đại thắng mùa xuân năm 1975 thống nhất đất nước…
+
+                Với giá trị và tầm vóc chiến công được đúc kết bằng xương máu, công sức của hàng vạn chiến sĩ, đồng bào, khu căn cứ địa đạo Củ Chi đã được Bộ Văn hóa công nhận là Di tích Lịch sử Văn hóa quốc gia."
+                `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/DDC8.jpg" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Địa đạo củ chi 
+                    </h5>
+                    <p class="card-text">
+                      Địa đạo Củ Chi là hệ thống đường hầm phòng thủ trong lòng đất do dân quân huyện Củ Chi, Tp. Hồ Chí M
+                   </p>
+                    <a href="edit.html?section=ddvs&id=1" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "ddvs",
+          id:2,
+          text:`"ngày 18/4/2019 Nghĩa trang liệt sỹ huyện Hóc Môn đã được khởi công tại xã Đông Thạnh, huyện Hóc Môn
+                  Nghĩa trang liệt sỹ huyện Hóc Môn được thiết kế với quy mô, công suất 750 mộ và khu đất dự trữ , tổng mức đầu tư khoảng 61 tỷ đồng từ nguồn ngân sách thành phố tập trung. Việc xây dựng Nghĩa trang liệt sỹ huyện Hóc Môn với ý nghĩa nhằm nhớ ơn các đồng bào chiến sỹ đã hy sinh trong suốt quá trình của 02 cuộc kháng chiến gian khổ ở quê hương anh dũng nói riêng và cả nước nói chung. Đồng thời đây cũng là địa điểm giáo dục truyền thống tinh thần bất khuất của dân tộc cho các thế hệ trẻ và tương lai của đất nước
+                  "
+                  `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/NTLS HM 2.jpg" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Nghĩa trang liệt sĩ huyện Hóc Môn
+                    </h5>
+                    <p class="card-text">
+                        "ngày 18/4/2019 Nghĩa trang liệt sỹ huyện Hóc Môn đã được khởi công tại xã Đông Thạnh, huyện Hóc Môn
+                        "
+                   </p>
+                    <a href="edit.html?section=ddvs&id=2" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "ddvs",
+          id: 3,
+          text:`"Phát huy truyền thống vẻ vang của chiến khu xưa và nhằm đáp ứng nguyện vọng của của các tầng lớp Nhân dân, cũng như tâm nguyện của các đồng chí lão thành cách mạng, Đảng bộ Quận 12 đã quyết định xây dựng Nhà truyền thống chiến khu An Phú Đông tọa lạc tại số 474, Quốc lộ 1A, khu phố 3, phường An Phú Đông, Quận 12. Công trình này vừa là nơi lưu giữ những ký ức hào hùng của các thế hệ đi trước, cũng vừa là nơi để giáo dục truyền thống yêu nước, chủ nghĩa anh hùng cách mạng của dân tộc Việt Nam cho các thế hệ hôm nay và mai sau. Công trình này được xem là một trong những công trình trọng điểm của Đại hội Đảng bộ Quận 12, nhiệm kỳ II (2001 - 2005). Công trình có tổng diện tích 2,5 ha với tổng kinh phí đầu tư 15 tỷ đồng, được khánh thành vào năm 2006. Với lối kiến trúc độc đáo, nhiều mảng xanh, xây dựng theo kiến trúc hình “Quy” (Rùa) - một trong tứ linh, với đầu rùa là Văn Bia. Hình ảnh thần Kim Quy trong truyền thuyết là biểu hiện cho sự trường tồn, bất diệt
+
+              Bên trong Nhà truyền thống Chiến khu An Phú Đông là phòng trưng bày được bố trí với bố cục gồm 3 phần chính gồm “Hào hùng truyền thống Chiến khu An Phú Đông”, “Nghĩa tình An Phú Đông”, “An Phú Đông ngày nay” cùng nhiều hiện vật trưng bày được phục chế, đạn thần công… giúp tái hiện lại quá trình sống và chiến đấu của bộ đội địa phương và dân quân du kích trong chiến trường xưa.
+              "
+              `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/nha-truyen-thong-an-phu-dong.jpg" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Nhà truyền thống khu An Phú Đông
+                    </h5>
+                    <p class="card-text">
+                       Phát huy truyền thống vẻ vang của chiến khu xưa và nhằm đáp ứng nguyện vọng của của các tầng lớp Nhâ
+
+                   </p>
+                    <a href="edit.html?section=ddvs&id=3" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "cctgt",
+          id: 0,
+          text:`"Cầu nằm cuối tỉnh lộ 15, cầu Bến Súc, bắc qua sông Sài Gòn, nối liền TP HCM (xã Phú Mỹ Hưng, huyện Củ Chi) và tỉnh Bình Dương (xã Thanh Tuyền, huyện Dầu Tiếng), đang khẩn trương hoàn thành các công đoạn cuối. Theo dự kiến, cầu sẽ khánh thành vào cuối tháng 4 này.
+                Cầu Bến Súc dài 262 m, rộng 10 m; do Công ty Cầu 12, Tổng Công ty Xây dựng Công trình Giao thông 1 thi công trong thời gian 12 tháng, có tải trọng khoảng 30 tấn, với tổng kinh phí 20,4 tỷ đồng. 
+                Công trình do Bộ Giao thông Vận tải, TP HCM và tỉnh Bình Dương hợp tác đầu tư xây dựng. Khi cầu được đưa vào sử dụng, hành trình từ TP HCM đi các tỉnh Bình Dương, Tây Ninh sẽ được rút ngắn hơn 10 km.
+                "
+                `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Cau Ben Suc-01.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                   Cầu bến súc
+                    </h5>
+                    <p class="card-text">
+                      Cầu nằm cuối tỉnh lộ 15, cầu Bến Súc, bắc qua sông Sài Gòn, nối liền TP HCM (xã Phú Mỹ Hưng, huyện C
+
+                   </p>
+                    <a href="edit.html?seciton=cctgt&id=0" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "cctgt",
+          id: 1,
+          text:`"Cầu Phú Cường là một cây cầu bắc qua sông Sài Gòn, nối huyện Củ Chi, Thành phố Hồ Chí Minh và thành phố Thủ Dầu Một, tỉnh Bình Dương, Việt Nam. 
+                Cầu kết nối tỉnh lộ 8 (thuộc xã Bình Mỹ, huyện Củ Chi) với đường Huỳnh Văn Cù (thuộc các phường Phú Cường và Chánh Mỹ, thành phố Thủ Dầu Một).
+                Cầu Phú Cường được xây dựng lần đầu vào cuối những năm 1960. Vào tháng 11 năm 2004, cầu được khởi công xây mới với chiều dài 446 m, rộng 14 m. Theo đó, cầu Phú Cường cũ được tháo dỡ và một bến phà tạm được lập ra để kết nối giao thông hai bờ sông Sài Gòn trong thời gian thi công cầu mới. Cầu Phú Cường mới chính thức thông xe vào tháng 7 năm 2007.
+                "
+                `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Cau Phu Cuong-01.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                   Cầu Phú Cường 
+                    </h5>
+                    <p class="card-text">
+                      Cầu Phú Cường là một cây cầu bắc qua sông Sài Gòn, nối huyện Củ Chi, Thành phố Hồ Chí Minh và thành 
+
+                   </p>
+                    <a href="edit.html?section=cctgt&id=1" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "cctgt",
+          id: 2,
+          text:`"Cầu Phú Long là một cây cầu bắc qua sông Sài Gòn, nối Quận 12, Thành phố Hồ Chí Minh và thành phố Thuận An, tỉnh Bình Dương, Việt Nam.
+                Cầu nằm cách vị trí cầu sắt Phú Long cũ khoảng 1 km về phía hạ lưu, kết nối đường Hà Huy Giáp (thuộc phường Thạnh Lộc, Quận 12) và quốc lộ 13 (đoạn qua phường Lái Thiêu, thành phố Thuận An).
+                Cầu Phú Long và đường dẫn có tổng chiều dài 1.474 m. Trong đó, phần cầu chính dài 595 m, rộng 26 m với bốn làn xe cơ giới và hai làn xe hỗn hợp.
+                Công trình có tổng vốn đầu tư là 898 tỷ đồng, trong đó nguồn vốn ngân sách TP.HCM là 688 tỷ đồng và Bình Dương là 210 tỷ đồng. Cầu được khởi công vào tháng 11 năm 2008 và thông xe vào ngày 1 tháng 2 năm 2012.
+                Cầu Phú Long cũ (còn được gọi là cầu sắt Phú Long hay cầu sắt Lái Thiêu) được người Pháp xây dựng vào năm 1913, là cầu đường sắt thuộc tuyến Sài Gòn - Lộc Ninh dài 141 km. Cầu có dạng dàn thép Eiffel và dàn vòm thép với chiều dài 251,7m, có 5 trụ và 6 nhịp. Trong chiến tranh, cầu từng bị đánh sập hai lần, sau đó được phục hồi lại.
+                Cầu nằm cách cầu Phú Long hiện nay khoảng 1 km về phía thượng lưu, nối đường Hà Huy Giáp (Quận 12) với đường 3/2 (thành phố Thuận An).
+                Sau hơn 100 năm hoạt động, cầu đã xuống cấp, không đảm bảo an toàn giao thông nên đã được Sở Giao thông vận tải TP HCM cho tháo dỡ từ ngày 20 tháng 4 năm 2019.
+                "
+                `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Cau Phu Long-01.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                   Cầu Phú Long
+                    </h5>
+                    <p class="card-text">
+                   Cầu Phú Long là một cây cầu bắc qua sông Sài Gòn, nối Quận 12, Thành phố Hồ Chí Minh và thành phố Th
+
+                   </p>
+                    <a href="edit.html?section=cctgt&id=2" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "cctgt",
+          id: 3,
+          text:`"Cầu Bình Phước là một trong những cây cầu bắc qua sông Sài Gòn. Cầu nằm trên Quốc lộ 1, giáp ranh giữa Quận 12 và thành phố Thủ Đức.
+                Cầu có chiều dài 483 m, rộng 7 m gồm 11 nhịp với kinh phí đầu tư 104 tỷ đồng. Công ty xây dựng công trình giao thông 61 đã trải bê-tông nhựa cho cầu và cầu đã thông xe kỹ thuật vào ngày 26 tháng 4 năm 2003. Cầu Bình Phước thuộc Dự án đường xuyên Á, cầu có thiết kế cho 4 làn xe ô tô và 2 làn xe thô sơ, tải trọng 30 tấn. Hiện nay đã có cầu Bình Phước 2 nằm song song với cầu Bình Phước cũ, tải trọng từ 25 - 30 tấn.
+                "
+                `,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Cau Binh Phuoc-01.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                   Cầu Bình Phước
+                    </h5>
+                    <p class="card-text">
+                Cầu Bình Phước là một trong những cây cầu bắc qua sông Sài Gòn. Cầu nằm trên Quốc lộ 1, giáp ranh gi
+
+                   </p>
+                    <a href="edit.html?section=cctgt&id=3" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+      ];
+        const sectionOne=document.querySelector(".section-one");
+        const sectionFour=document.querySelector(".section-four");
+        //ham lay du lieu khi cho truoc id va section
+        function layDataTheoIdVaSection(idd,sectionn)
+        {
+          for(let i=0;i<data.length;i++)
+          {
+            if(data[i].id==idd && data[i].section==sectionn)
+              return data[i];
+          }
+          return null;
+        }
+        //ham nap du lieu vao cac section
+        function solve(s,str,id){
+          id=parseFloat(id);
+          let html="";
+          const e=new Set();
+          console.log("id khong duoc trung la: "+id);
+          e.add(id);
+          for(let i=0;i<3;i++)
+          {
+            let n=Math.floor(Math.random()*4);
+            while(e.has(n))
+            {
+              n=Math.floor(Math.random()*4);
+            }
+            e.add(n);
+            console.log("id la :"+id);
+            console.log("n la :"+n);
+            const dataa=layDataTheoIdVaSection(n,str);
+            html+=dataa.content;
+          }
+          s.innerHTML=html;
+        }
+        //lay cac gia tri url
+        const urlParam= new URLSearchParams(window.location.search);
+        const section=urlParam.get("section");
+        const id=urlParam.get("id");
+        //goi ham de nap du lieu
+        //nap bai chi tiet bai viet
+        let edit=layDataTheoIdVaSection(id,section);
+        sectionOne.innerHTML=edit.content;
+        //nap text
+        let text=document.querySelector(".section-one .card-text");
+        text.innerHTML=edit.text;
+        //xoa nut xem them
+        sectionOne.querySelector(".btn").remove();
+        //cho bai viet nam toan man hinh
+        let div=document.querySelector(".col-md-4");
+        div.classList.remove(".col-md-4");
+        div.classList.add("col-md-12");
+        //nap cac bai viet tuong tu 
+        solve(sectionFour,section,id);
+    </script>
+    <footer class="py-5 mt-4" style="background-color: pink">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <a href="index.html">
+              <img
+                src="img/ten du an.png"
+                alt="logo"
+                class="img-fluid"
+                style="height: 70px"
+              />
+            </a>
+          </div>
+          <div class="col-md-8">
+            <p>thông tin bản quyền Thành Đoàn TP.HCM</p>
+            <p>thông tin liên hệ Thành Đoàn TP.HCM</p>
+            <p>Địa chỉ:Số 1 Phạm Ngọc Thạch, Quận 1, TP HCM</p>
+            <p>Email: thanhdoan@tphcm.gov.vn</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

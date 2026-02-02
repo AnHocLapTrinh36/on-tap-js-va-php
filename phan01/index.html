@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Chu</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav style="background-color: pink">
+        <div class="container">
+          <div class="navbar navbar-expand-lg">
+            <a href="index.html">
+              <img
+                src="img/ten du an.png"
+                alt="logo"
+                class="img-fluid"
+                style="width: 70px"
+              />
+            </a>
+            <button
+              class="navbar-toggler"
+              data-bs-target="#menu"
+              data-bs-toggle="collapse"
+            >
+              <i class="navbar-toggler-icon"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+              <ul class="navbar-nav mx-auto">
+                <li class="nav-item mx-5">
+                  <a href="index.html" class="nav-link">Trang chủ</a>
+                </li>
+                <li class="nav-item mx-5">
+                  <a href="gioithieu.html"  class="nav-link">Giới thiệu</a>
+                </li>
+                <li class="nav-item mx-5">
+                  <a href="baiviet.html"  class="nav-link">Bài viết</a>
+                </li>
+                <li class="nav-item mx-5" class="nav-link">
+                  <a href="#"class="nav-link">Liên hệ</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- section one -->
+      <section>
+        <div class="container">
+          <h2>SÔNG SÀI GÒN - CON SÔNG THÀNH PHỐ TÔI</h2>
+          <div class="card section-one"></div>
+        </div>
+      <section>
+      <!--end section one -->
+      <!-- section two -->
+      <section>
+        <div class="container">
+          <h2>BẢO TÀNG, DI TÍCH LỊCH SỬ</h2>
+          <div class="row section-two"></div>
+        </div>
+      </section>
+      <!--end section two -->
+      <!-- section three -->
+      <section>
+        <div class="container">
+          <h2>ĐỊA ĐIỂM VEN SÔNG</h2>
+          <div class="row section-three"></div>
+        </div>
+      </section>
+      <!--end section three -->
+      <!-- section four -->
+      <section>
+        <div class="container">
+          <h2>CÁC CÔNG TRÌNH GIAO THÔNG</h2>
+          <div class="row section-four"></div>
+        </div>
+      </section>
+      <!--end section four -->
+    </main>
+    <script>
+      const data = [
+        {
+          section: "ssg",
+          id: 0,
+          content: `
+         <img src='' alt=''>
+              <div class="card-body">
+                <h5 class="card-title">
+                    <p class="card-text">
+
+                    </p>
+                </h5>
+              </div>`,
+        },
+        {
+          section: "btdtls",
+          id: 0,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/2.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                      Dinh Độc Lập 
+                    </h5>
+                    <p class="card-text">
+                        Năm 1868, chính quyền Pháp bắt đầu cho thiết kế và xây dựng tại trung tâm thành phố Sài Gòn một Dinh
+                      </p>
+                       <a href="edit.html?section=btdtls&id=0" class="btn btn-primary">Xem thêm </a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "btdtls",
+          id: 1,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/2.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                       Điện Ngọc Hoàng
+                    </h5>
+                    <p class="card-text">
+                        Điện Ngọc Hoàng (Chùa Phước Hải) tọa lạc tại số 73 đường Mai Thị Lựu, phường Đa Kao, Quận 1, là một 
+                   <a href="edit.html?section=btdtls&id=1" class="btn btn-primary">Xem thêm </a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "btdtls",
+          id: 2,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Mieu Thien Hau 5.jpg" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                      Miếu Thiên Hậu
+                    </h5>
+                    <p class="card-text">
+                      Miếu Thiên Hậu được khởi dựng năm 1887, là một trong những nơi thờ tự lâu đời nhất của người Hoa tại
+                     </p>
+                      <a href="edit.html?section=btdtls&id=2" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "btdtls",
+          id: 3,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/4.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Bảo tàng lịch sử Hồ Chí Minh
+                    </h5>
+                    <p class="card-text">
+                       Bảo tàng Lịch sử TP. Hồ Chí Minh, trước đây là Bảo tàng Blanchard de la Brosse thành lập năm 1929 và
+                    </p>
+                    <a href="edit.html?section=btdtls&id=3" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "ddvs",
+          id: 0,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/16-14047024021321.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Địa đạo bến đình 
+                    </h5>
+                    <p class="card-text">
+                 Sau Đồng khởi, đến năm 1967 phong trào đào địa đạo ở Củ Chi từng bước được cải tiến và phát triển mạ
+                   </p>
+                    <a href="edit.html?section=ddvs&id=0" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        }
+        ,
+        {
+          section: "ddvs",
+          id: 1,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/DDC8.jpg" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Địa đạo củ chi 
+                    </h5>
+                    <p class="card-text">
+                      Địa đạo Củ Chi là hệ thống đường hầm phòng thủ trong lòng đất do dân quân huyện Củ Chi, Tp. Hồ Chí M
+                   </p>
+                    <a href="edit.html?section=ddvs&id=1" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "ddvs",
+          id:2,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/NTLS HM 2.jpg" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Nghĩa trang liệt sĩ huyện Hóc Môn
+                    </h5>
+                    <p class="card-text">
+                        "ngày 18/4/2019 Nghĩa trang liệt sỹ huyện Hóc Môn đã được khởi công tại xã Đông Thạnh, huyện Hóc Môn
+                        "
+                   </p>
+                    <a href="edit.html?section=ddvs&id=2" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "ddvs",
+          id: 3,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/nha-truyen-thong-an-phu-dong.jpg" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                     Nhà truyền thống khu An Phú Đông
+                    </h5>
+                    <p class="card-text">
+                       Phát huy truyền thống vẻ vang của chiến khu xưa và nhằm đáp ứng nguyện vọng của của các tầng lớp Nhâ
+
+                   </p>
+                    <a href="edit.html?section=ddvs&id=3" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "cctgt",
+          id: 0,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Cau Ben Suc-01.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                   Cầu bến súc
+                    </h5>
+                    <p class="card-text">
+                      Cầu nằm cuối tỉnh lộ 15, cầu Bến Súc, bắc qua sông Sài Gòn, nối liền TP HCM (xã Phú Mỹ Hưng, huyện C
+
+                   </p>
+                    <a href="edit.html?section=cctgt&id=0" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "cctgt",
+          id: 1,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Cau Phu Cuong-01.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                   Cầu Phú Cường 
+                    </h5>
+                    <p class="card-text">
+                      Cầu Phú Cường là một cây cầu bắc qua sông Sài Gòn, nối huyện Củ Chi, Thành phố Hồ Chí Minh và thành 
+
+                   </p>
+                    <a href="edit.html?section=cctgt&id=1" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "cctgt",
+          id: 2,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Cau Phu Long-01.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                   Cầu Phú Long
+                    </h5>
+                    <p class="card-text">
+                   Cầu Phú Long là một cây cầu bắc qua sông Sài Gòn, nối Quận 12, Thành phố Hồ Chí Minh và thành phố Th
+
+                   </p>
+                    <a href="edit.html?section=cctgt&id=2" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+        {
+          section: "cctgt",
+          id: 3,
+          content: `
+         <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="img/Cau Binh Phuoc-01.png" alt="">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                   Cầu Bình Phước
+                    </h5>
+                    <p class="card-text">
+                Cầu Bình Phước là một trong những cây cầu bắc qua sông Sài Gòn. Cầu nằm trên Quốc lộ 1, giáp ranh gi
+
+                   </p>
+                    <a href="edit.html?section=cctgt&id=3" class="btn btn-primary">Xem thêm</a>
+                  </div>
+                </div>
+              </div>`,
+        },
+      ];
+        const sectionOne=document.querySelector(".section-one");
+        const sectionTwo=document.querySelector(".section-two");
+        const sectionThree=document.querySelector(".section-three");
+        const sectionFour=document.querySelector(".section-four");
+        //ham lay du lieu khi cho truoc id va section
+        function layDataTheoIdVaSection(idd,sectionn)
+        {
+          for(let i=0;i<data.length;i++)
+          {
+            if(data[i].id==idd && data[i].section==sectionn)
+              return data[i];
+          }
+          return null;
+        }
+        //ham nap du lieu vao cac section
+        function solve(s,str){
+          let html="";
+          const e=new Set();
+          for(let i=0;i<3;i++)
+          {
+            let n=Math.floor(Math.random()*4);
+            while(e.has(n))
+            {
+              n=Math.floor(Math.random()*4);
+            }
+            e.add(n);
+            const dataa=layDataTheoIdVaSection(n,str);
+            html+=dataa.content;
+          }
+          s.innerHTML=html;
+        }
+        //goi ham de nap du lieu
+        solve(sectionTwo,"btdtls");
+        solve(sectionThree,"ddvs");
+        solve(sectionFour,"cctgt");
+    </script>
+    <footer class="py-5 mt-4" style="background-color: pink">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <a href="index.html">
+              <img
+                src="img/ten du an.png"
+                alt="logo"
+                class="img-fluid"
+                style="height: 70px"
+              />
+            </a>
+          </div>
+          <div class="col-md-8">
+            <p>thông tin bản quyền Thành Đoàn TP.HCM</p>
+            <p>thông tin liên hệ Thành Đoàn TP.HCM</p>
+            <p>Địa chỉ:Số 1 Phạm Ngọc Thạch, Quận 1, TP HCM</p>
+            <p>Email: thanhdoan@tphcm.gov.vn</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

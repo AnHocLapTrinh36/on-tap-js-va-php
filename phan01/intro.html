@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>intro</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <div class="container1">
+            <div class="background-map"></div>
+            <div class="background-overlay"></div>
+            <div class="khung">
+                <div class="map">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <i class="fa-solid fa-chevron-up"></i>
+                    <i class="fa-solid fa-chevron-down"></i>
+                    <div class="vienTren"></div>
+                    <div class="vienDuoi"></div>
+                </div>
+                <div class="containerLogo">
+                    <img src="img/ten du an.png" class="logo" alt="logo">
+                    <img src="img/UBND_TP_HCM.png"class="logo round" alt="logo">
+                    <img src="img/thanh doan tphcm.png"class="logo" alt="logo">
+                    <img src="img/FPT_Polytechnic.png"class="logo" alt="logo">
+                </div>
+            </div>
+            <div class="text-left">SÔNG SÀI GÒN</div>
+            <div class="text-right">CON SÔNG CỦA <br>THÀNH PHỐ TÔI</div>
+        </div>
+    </main>
+    <script>
+        const vienTren=document.querySelector(".vienTren");
+        const vienDuoi=document.querySelector(".vienDuoi");
+        const nutTop=document.querySelector(".fa-chevron-up");
+        const nutDown=document.querySelector(".fa-chevron-down");
+        const map=document.querySelector(".map");
+        const iconMap=document.querySelector(".fa-location-dot");
+        nutTop.addEventListener("click",function(){
+            map.style.backgroundPosition="0% 0%";
+            iconMap.style.top="12%";
+            iconMap.style.left="19%";
+        })
+        nutDown.addEventListener("click",function(){
+            map.style.backgroundPosition="0% 100%";
+            iconMap.style.top="68%";
+            iconMap.style.left="73%";
+        })
+        vienTren.addEventListener("mouseenter",function(){
+              map.style.backgroundPosition="0% 0%";
+            iconMap.style.top="12%";
+            iconMap.style.left="19%";
+        })
+        vienDuoi.addEventListener("mouseenter",function(){
+            map.style.backgroundPosition="0% 100%";
+            iconMap.style.top="68%";
+            iconMap.style.left="73%";
+        })
+    </script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery-3.7.1.min.js"></script>
+</body>
+</html>
